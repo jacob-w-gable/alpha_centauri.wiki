@@ -165,7 +165,7 @@ Here is a visual representation of the keymap.
       ,-----------------------------.             ,-----------------------------.
       | PgU | Hme |  Up | End |  M1 |             |     |     |     |     |     |
 ,-----+-----+-----+-----+-----+-----|             |-----+-----+-----+-----+-----+-----.
-|  CL | PgD | Lft | Dwn | Rgt |  M2 |             |     | Esc |  M7 | Del |  ~  |     |
+|  CL | PgD | Lft | Dwn | Rgt |  M2 |             |     | Esc | Sup | Del |  ~  |     |
 |-----+-----+-----+-----+-----+-----|             |-----+-----+-----+-----+-----+-----|
 | Sft | Ctl | Alt |  M4 |  M5 |  M3 |             |     |     |     |     |     |     |
 `-----------------------+-----+-----+-----. ,-----+-----+-----+-----------------------'
@@ -248,12 +248,12 @@ Because having an apostrophe is a common part of many words, I found it better t
 The summary of what's enabled/disabled:
 
 Enabled:
+- `Bks`/Layer3
 - `=`/`Ctrl`
 - `Tab`/Layer2
 - `Shift`/`Enter`
 
 Disabled:
-- `Bks`/Layer3
 - `'`/Layer2
 - `-`/`Alt`
 - Anything else (default)
