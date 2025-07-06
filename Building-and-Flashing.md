@@ -46,7 +46,7 @@ git clone git@github.com:jacob-w-gable/alpha_centauri.git
 Create a symlink into your QMK directory:
 
 ```bash
-ln -s ~/Projects/alpha_centauri ~/qmk_firmware/keyboards/alpha-centauri
+ln -s ~/Projects/alpha_centauri ~/qmk_firmware/keyboards/alpha_centauri
 ```
 
 Now you can `cd` into the keymap directory, and you are ready to build the firmware.
