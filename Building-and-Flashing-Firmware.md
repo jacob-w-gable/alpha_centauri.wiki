@@ -22,7 +22,7 @@ Run qmk setup:
 qmk setup
 ```
 
-Now, you can test the environment by building a firmware. For example:
+Now, you can test the environment by building a firmware for some random keyboard. For example:
 
 ```bash
 qmk compile -kb crkbd/rev1 -km default
@@ -49,7 +49,7 @@ Create a symlink into your QMK directory:
 ln -s ~/Projects/alpha_centauri ~/qmk_firmware/keyboards/alpha_centauri
 ```
 
-Now you can `cd` into the keymap directory, and you are ready to build the firmware.
+Now you can `cd` into the `keymaps/default` directory, and you are ready to build the firmware.
 
 ## Building the firmware
 
